@@ -17,7 +17,7 @@
 ## 🧠 About Me
 I'm a **B.Tech Computer Science student specializing in Artificial Intelligence & Machine Learning**, passionate about building software systems that are **intelligent, scalable, reliable, and secure**.
 I enjoy working across the complete engineering lifecycle:
-```text
+
         IDEA
           ↓
      ARCHITECTURE
