@@ -13,9 +13,9 @@
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
----
-## 🧠 About Me
-I'm a **B.Tech Computer Science student specializing in Artificial Intelligence & Machine Learning**, passionate about building software systems that are **intelligent, scalable, reliable, and secure**.
+
+
+I'm a B.Tech Computer Science student specializing in Artificial Intelligence & Machine Learning**, passionate about building software systems that are **intelligent, scalable, reliable, and secure**.
 I enjoy working across the complete engineering lifecycle:
 
         IDEA
