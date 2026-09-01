@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Vishva Kanna 👋</h1>
+<h1 align="center">Hi, I'm Vishva  👋</h1>
 <p align="center">
   <b>AI/ML Engineer · Backend · Cloud · DevOps · SRE · Security</b>
 </p>
