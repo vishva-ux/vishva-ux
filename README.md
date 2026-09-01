@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Vishva  👋</h1>
 <p align="center">
-  <b>AI/ML Engineer · Backend · Cloud · DevOps · SRE · Security</b>
+  <b>AI/ML Engineer · Full-Stack Developer · Cloud · DevOps · SRE · Security</b>
 </p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=850&lines=Artificial+Intelligence+%26+Machine+Learning;Backend+Engineering;Cloud-Native+Systems;DevOps+%26+Kubernetes;Observability+%26+SRE;Security+Engineering" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=900&lines=Artificial+Intelligence+%26+Machine+Learning;Full-Stack+Software+Engineering;Backend+%26+Distributed+Systems;Cloud-Native+Architecture;DevOps+%26+Kubernetes;Observability+%26+SRE;Security+Engineering" />
 </p>
 <p align="center">
   <a href="https://github.com/vishva-ux">
@@ -15,140 +15,203 @@
 </p>
 ---
 ## 🧠 About Me
-I'm a **B.Tech Computer Science student specializing in Artificial Intelligence & Machine Learning**, passionate about building systems that are **intelligent, scalable, reliable, and secure**.
-My interests span the complete engineering lifecycle:
+I'm a **B.Tech Computer Science student specializing in Artificial Intelligence & Machine Learning**, passionate about building software systems that are **intelligent, scalable, reliable, and secure**.
+I enjoy working across the complete engineering lifecycle:
 ```text
-AI / ML
-   ↓
-Backend Engineering
-   ↓
-Cloud-Native Systems
-   ↓
-DevOps & Kubernetes
-   ↓
-Observability & SRE
-   ↓
-Security Engineering
+        IDEA
+          ↓
+     ARCHITECTURE
+          ↓
+        BUILD
+          ↓
+        TEST
+          ↓
+    CONTAINERIZE
+          ↓
+       DEPLOY
+          ↓
+      OBSERVE
+          ↓
+       SECURE
+          ↓
+        SCALE
+          ↓
+       ITERATE
 
-I enjoy going beyond “it works” and thinking about how systems are designed, deployed, monitored, secured, scaled, and maintained in production.
+My interests sit at the intersection of AI/ML, full-stack development, backend engineering, cloud-native systems, DevOps, SRE, observability, distributed systems, and cybersecurity.
 
 ⸻
 
 ⚡ Engineering Focus
 
-🤖 AI / ML	⚙️ Backend
-Machine Learning	API Engineering
-Predictive Systems	Microservices
-Intelligent Applications	Distributed Systems
-MLOps	System Design
-☁️ Cloud / DevOps	📊 SRE
-Docker	Observability
-Kubernetes	SLO / SLA
-CI/CD	MTTR
-Cloud-Native Architecture	Error Budgets
-🛡️ Security	🏗️ Engineering
-SOC / SIEM	Scalability
-Threat Detection	Resilience
-Security Analytics	Automation
-MITRE ATT&CK	Production Systems
+<table>
+<tr>
+<td width="50%">
+
+🤖 AI / ML
+
+• Machine Learning
+• Predictive Systems
+• Intelligent Applications
+• MLOps
+• Data Processing
+
+</td>
+<td width="50%">
+
+💻 Software Engineering
+
+• Full-Stack Development
+• Backend Engineering
+• REST APIs
+• Microservices
+• Distributed Systems
+
+</td>
+</tr>
+<tr>
+<td>
+
+☁️ Cloud & DevOps
+
+• Docker
+• Kubernetes
+• CI/CD
+• Cloud-Native Architecture
+• Infrastructure Automation
+
+</td>
+<td>
+
+📊 SRE & Observability
+
+• Prometheus
+• Grafana
+• Loki
+• SLO / SLA
+• MTTR & Error Budgets
+
+</td>
+</tr>
+<tr>
+<td>
+
+🛡️ Security
+
+• SOC / SIEM
+• Threat Detection
+• Security Analytics
+• Threat Intelligence
+• MITRE ATT&CK
+
+</td>
+<td>
+
+🏗️ Systems
+
+• System Design
+• Scalability
+• Reliability
+• Resilience
+• Performance Engineering
+
+</td>
+</tr>
+</table>
 
 ⸻
 
 🛠️ Technology Stack
 
-Languages
+👨‍💻 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,cs,java,js,ts" />
+<img src="https://skillicons.dev/icons?i=python,java,cs,js,ts" />
 </p>
 
-SQL
+Python · Java · C# · JavaScript · TypeScript · SQL
 
-AI / Machine Learning
-
-Scikit-learn XGBoost Pandas NumPy Joblib
-
-Backend & APIs
-
-FastAPI ASP.NET Core REST APIs Microservices JWT WebSockets SignalR
-
-Frontend
+🌐 Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,tailwind,html,css" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
 </p>
 
-Leaflet Recharts
+React.js · Next.js · TypeScript · JavaScript · Tailwind CSS · Leaflet · Recharts
 
-Cloud & DevOps
+⚙️ Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,git,githubactions,nginx" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,dotnet" />
 </p>
 
-Databases
+Node.js · Express.js · FastAPI · ASP.NET Core · REST APIs · Microservices · JWT · WebSockets · SignalR
+
+🤖 AI / Machine Learning
+
+Scikit-learn · XGBoost · Pandas · NumPy · Joblib
+
+🗄️ Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=postgres,redis,elasticsearch" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,elasticsearch" />
 </p>
 
-PostGIS
+PostgreSQL · MySQL · MongoDB · PostGIS · Redis · Elasticsearch
 
-Observability
+☁️ Cloud & DevOps
 
-Prometheus Grafana Loki Alertmanager
+<p>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,git,githubactions,nginx,linux" />
+</p>
 
-Security
+Docker · Kubernetes · Git · GitHub Actions · NGINX · Linux
 
-SOC SIEM Threat Intelligence MITRE ATT&CK Security Analytics
+📊 Observability & SRE
+
+Prometheus · Grafana · Loki · Alertmanager
+
+SLO · SLA · MTTR · Error Budgets · Incident Management
+
+🛡️ Security
+
+SOC · SIEM · Threat Intelligence · MITRE ATT&CK · Security Analytics
 
 ⸻
 
-🏗️ Engineering Mindset
+🧩 My Engineering Philosophy
 
-        IDEA
-         │
-         ▼
-   ARCHITECTURE
-         │
-         ▼
-       BUILD
-         │
-         ▼
-        TEST
-         │
-         ▼
-   CONTAINERIZE
-         │
-         ▼
-      DEPLOY
-         │
-         ▼
-     OBSERVE
-         │
-         ▼
-      SECURE
-         │
-         ▼
-       SCALE
-         │
-         ▼
-      ITERATE
+Don’t just build software. Build systems that can survive production.
 
-Build it. Deploy it. Observe it. Secure it. Scale it.
+I care about the complete lifecycle of a system:
+
+Code → APIs → Containers → Infrastructure → Deployment → Monitoring → Reliability → Security
+
+The goal is simple:
+
+Reliable
+   +
+Scalable
+   +
+Observable
+   +
+Secure
+   +
+Maintainable
 
 ⸻
 
 🎯 Currently Exploring
 
 ☸ Kubernetes & Cloud-Native Architecture
-⚙ Distributed Systems
-📊 Site Reliability Engineering
+⚙ Distributed Systems & Backend Engineering
 🤖 AI / ML Engineering
 🔄 MLOps & CI/CD
+📊 Site Reliability Engineering
 📈 Observability & Production Monitoring
 🛡 Cybersecurity & Threat Detection
 🏗 System Design & Scalable Architecture
+🌐 Modern Full-Stack Development
 
 ⸻
 
@@ -172,6 +235,14 @@ Build it. Deploy it. Observe it. Secure it. Scale it.
 
 ⸻
 
+🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=vishva-ux&no-frame=true&no-bg=true&margin-w=6&row=1" />
+</p>
+
+⸻
+
 🌐 Connect With Me
 
 <p align="center">
@@ -190,7 +261,7 @@ Build it. Deploy it. Observe it. Secure it. Scale it.
 
 <p align="center">
 
-AI × Cloud × DevOps × SRE × Security
+AI × CODE × CLOUD × DEVOPS × SRE × SECURITY
 
 Engineering systems that don’t just work — they keep working.
 
