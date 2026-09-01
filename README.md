@@ -1,28 +1,28 @@
-# 👋 Hi, I'm Vishva Kanna
+<h1 align="center">Hi, I'm Vishva Kanna 👋</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=900&lines=AI%2FML+Engineer+%7C+Cloud+%26+DevOps+%7C+Full+Stack;Building+Production-Ready+Systems;AI+%2B+Cloud+%2B+SRE+%2B+Security;Designing+Systems+That+Scale" />
+  <b>AI/ML Engineer · Backend · Cloud · DevOps · SRE · Security</b>
+</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=850&lines=Artificial+Intelligence+%26+Machine+Learning;Backend+Engineering;Cloud-Native+Systems;DevOps+%26+Kubernetes;Observability+%26+SRE;Security+Engineering" />
 </p>
 <p align="center">
   <a href="https://github.com/vishva-ux">
-    <img src="https://img.shields.io/badge/GitHub-vishva--ux-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-vishva--ux-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="mailto:vishvasaimon@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-</p>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vishva-ux&label=Profile%20Views&color=36BCF7&style=flat" />
 </p>
 ---
-## 🧑‍💻 About Me
-I'm a **B.Tech Computer Science student specializing in Artificial Intelligence & Machine Learning**, passionate about designing and building **production-oriented software systems**.
-My engineering interests sit at the intersection of:
+## 🧠 About Me
+I'm a **B.Tech Computer Science student specializing in Artificial Intelligence & Machine Learning**, passionate about building systems that are **intelligent, scalable, reliable, and secure**.
+My interests span the complete engineering lifecycle:
 ```text
 AI / ML
    ↓
 Backend Engineering
    ↓
-Cloud Architecture
+Cloud-Native Systems
    ↓
 DevOps & Kubernetes
    ↓
@@ -30,342 +30,144 @@ Observability & SRE
    ↓
 Security Engineering
 
-I enjoy taking systems from idea → architecture → implementation → containerization → deployment → monitoring → reliability.
-
-What drives me
-
-* 🤖 Building intelligent AI/ML-powered applications
-* ☁️ Designing cloud-native and distributed systems
-* ⚙️ Automating software delivery with CI/CD
-* ☸️ Working with Kubernetes and containerized infrastructure
-* 📊 Building observability and SRE platforms
-* 🛡️ Exploring cybersecurity, SOC and SIEM systems
-* 🧩 Solving complex engineering problems through clean architecture
-
-Build it. Containerize it. Deploy it. Observe it. Secure it. Scale it.
+I enjoy going beyond “it works” and thinking about how systems are designed, deployed, monitored, secured, scaled, and maintained in production.
 
 ⸻
 
-🚀 Featured Projects
+⚡ Engineering Focus
 
-📊 Enterprise Observability & SRE Platform
-
-Domain: Site Reliability Engineering Observability DevOps Cloud Infrastructure
-
-A centralized cloud-native observability and SRE platform designed to monitor multiple Kubernetes namespaces and cloud-native applications from a unified operational dashboard.
-
-✨ Highlights
-
-* 🔍 Multi-namespace Kubernetes monitoring
-* 📈 Prometheus-based metrics collection
-* 📊 Grafana operational dashboards
-* 📝 Loki centralized log aggregation
-* 🚨 Alertmanager alert routing
-* 🎯 SLO and error-budget monitoring
-* ⏱️ MTTR and incident analytics
-* ❤️ Cluster and application health monitoring
-* 🔐 Ingress-based access control
-* 💾 Persistent monitoring storage
-* ☸️ Kubernetes-native monitoring architecture
-
-🛠️ Technologies
-
-Kubernetes Docker Prometheus Grafana Loki Alertmanager
-
-FastAPI Python Kubernetes SDK React.js NGINX Ingress Git GitHub
+🤖 AI / ML	⚙️ Backend
+Machine Learning	API Engineering
+Predictive Systems	Microservices
+Intelligent Applications	Distributed Systems
+MLOps	System Design
+☁️ Cloud / DevOps	📊 SRE
+Docker	Observability
+Kubernetes	SLO / SLA
+CI/CD	MTTR
+Cloud-Native Architecture	Error Budgets
+🛡️ Security	🏗️ Engineering
+SOC / SIEM	Scalability
+Threat Detection	Resilience
+Security Analytics	Automation
+MITRE ATT&CK	Production Systems
 
 ⸻
 
-⚡ ChargeWise AI
+🛠️ Technology Stack
 
-Domain: Artificial Intelligence EV Infrastructure Geospatial Systems Intelligent Routing
+Languages
 
-An enterprise-grade EV Charging Station Locator, AI Route Planner & Intelligent Slot Booking Platform designed to combine geospatial computing, machine learning and real-time charging infrastructure.
+<p>
+<img src="https://skillicons.dev/icons?i=python,cs,java,js,ts" />
+</p>
 
-🤖 AI & Intelligence
+SQL
 
-* 🧠 XGBoost-based charging wait-time prediction
-* 📍 PostGIS-powered geospatial station discovery
-* 🏆 Intelligent station recommendation engine
-* 🔋 Battery-aware route planning
-* 🚗 Automatic fast-charging stop optimization
-* 🕐 Off-peak charging recommendations
-* 📊 ML model accuracy monitoring
+AI / Machine Learning
 
-🏢 Enterprise Features
+Scikit-learn XGBoost Pandas NumPy Joblib
 
-* 🔐 JWT authentication and role-based authorization
-* 📅 Conflict-free slot booking
-* 🔒 Atomic transactions and distributed locking
-* 📱 QR-based charging passes
-* 💳 Mock card, UPI and EV fleet wallet payments
-* ⚡ Redis caching
-* 🔄 SignalR real-time station updates
-* 📈 Revenue and infrastructure analytics
-* 🗺️ Interactive Leaflet maps
+Backend & APIs
 
-🛠️ Technologies
+FastAPI ASP.NET Core REST APIs Microservices JWT WebSockets SignalR
 
-ASP.NET Core 8 C# React 18 TypeScript FastAPI
+Frontend
 
-PostgreSQL PostGIS Redis SignalR
+<p>
+<img src="https://skillicons.dev/icons?i=react,tailwind,html,css" />
+</p>
 
-XGBoost Scikit-learn Pandas NumPy
+Leaflet Recharts
 
-Docker Tailwind CSS Leaflet.js Recharts JWT
+Cloud & DevOps
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,git,githubactions,nginx" />
+</p>
+
+Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,redis,elasticsearch" />
+</p>
+
+PostGIS
+
+Observability
+
+Prometheus Grafana Loki Alertmanager
+
+Security
+
+SOC SIEM Threat Intelligence MITRE ATT&CK Security Analytics
 
 ⸻
 
-🛡️ SentinelX
+🏗️ Engineering Mindset
 
-Domain: SOC SIEM Threat Detection Security Analytics
-
-An enterprise-grade Security Operations Center (SOC) & Security Information and Event Management (SIEM) platform designed for high-throughput security telemetry, real-time threat detection, correlation and incident response.
-
-🔐 Security Capabilities
-
-* 🖥️ SOC executive security dashboard
-* 📡 Real-time security telemetry
-* 🔎 SIEM log explorer
-* 🔤 KQL-based log search
-* 🚨 Security incident management
-* 🎯 MITRE ATT&CK® threat coverage
-* 🖥️ Asset risk inventory
-* 🌐 Threat intelligence feeds
-* 🧾 Immutable audit logging
-* 🔥 Security attack simulation lab
-* 📊 Security posture scoring
-* ⚠️ High-risk asset identification
-
-🧪 Attack Simulation
-
-Synthetic attack scenarios include:
-
-SQL Injection XSS Brute Force Credential Stuffing
-
-Port Scanning DDoS Privilege Escalation
-
-Reverse Shell Ransomware Insider Exfiltration
-
-🛠️ Technologies
-
-React TypeScript ASP.NET Core C#
-
-PostgreSQL Redis Elasticsearch SignalR JWT
-
-SOC SIEM MITRE ATT&CK Threat Intelligence
-
-⸻
-
-🎧 SupportSphere
-
-Domain: ITSM Incident Management SRE Cloud-Native
-
-An enterprise IT Service Desk & Incident Management Platform designed to streamline incident tracking, ticket lifecycle management, SLA monitoring and automated support workflows.
-
-🏢 Enterprise Capabilities
-
-* 🎫 Complete ticket lifecycle management
-* 👥 Role-based authentication and authorization
-* 🔄 Ticket assignment workflows
-* 🚨 Automated escalation policies
-* ⏱️ SLA monitoring and breach management
-* 📡 Real-time incident status tracking
-* 🔌 RESTful enterprise APIs
-* 📊 Centralized application monitoring
-* 📝 Centralized log aggregation
-* 🔎 Production troubleshooting and root-cause analysis
-* ☸️ Kubernetes-based deployment
-* 🌐 NGINX Ingress
-* 🔄 GitHub Actions CI/CD
-
-🛠️ Technologies
-
-Python FastAPI React.js PostgreSQL
-
-Docker Kubernetes GitHub Actions
-
-Prometheus Grafana Loki NGINX JWT
-
-⸻
-
-🧰 Technology Stack
-
-💻 Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,cs,js,ts" />
-</p>
-
-🤖 AI / Machine Learning
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" />
-</p>
-
-Additional:
-
-XGBoost Pandas NumPy Joblib Machine Learning Predictive Analytics
-
-🌐 Frontend
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite" />
-</p>
-
-⚙️ Backend
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,dotnet" />
-</p>
-
-REST APIs Microservices JWT SignalR WebSockets
-
-☁️ Cloud & DevOps
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,terraform,jenkins,githubactions,nginx" />
-</p>
-
-🗄️ Databases
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,elasticsearch" />
-</p>
-
-📊 Observability
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana" />
-</p>
-
-Prometheus Grafana Loki Alertmanager SLO SLA MTTR Error Budgets
-
-⸻
-
-🏗️ Engineering Architecture
-
-                         ┌─────────────────────┐
-                         │       USERS         │
-                         └──────────┬──────────┘
-                                    │
-                                    ▼
-                         ┌─────────────────────┐
-                         │   React Frontend    │
-                         └──────────┬──────────┘
-                                    │
-                                    ▼
-                         ┌─────────────────────┐
-                         │    NGINX / API      │
-                         │      Gateway        │
-                         └──────────┬──────────┘
-                                    │
-                    ┌───────────────┼───────────────┐
-                    ▼               ▼               ▼
-             ┌────────────┐  ┌────────────┐  ┌────────────┐
-             │  FastAPI   │  │ ASP.NET    │  │  ML / AI   │
-             │  Services  │  │  Services  │  │  Services  │
-             └─────┬──────┘  └─────┬──────┘  └─────┬──────┘
-                   │               │               │
-                   └───────────────┼───────────────┘
-                                   ▼
-                         ┌─────────────────────┐
-                         │    Data Layer       │
-                         │ PostgreSQL / Redis  │
-                         │ Elasticsearch       │
-                         └──────────┬──────────┘
-                                    │
-                                    ▼
-                         ┌─────────────────────┐
-                         │ Docker / Kubernetes │
-                         └──────────┬──────────┘
-                                    │
-              ┌─────────────────────┼─────────────────────┐
-              ▼                     ▼                     ▼
-       ┌─────────────┐       ┌─────────────┐       ┌─────────────┐
-       │ Prometheus  │       │   Grafana   │       │    Loki     │
-       │   Metrics   │       │ Dashboards  │       │    Logs     │
-       └──────┬──────┘       └─────────────┘       └─────────────┘
-              │
-              ▼
-       ┌─────────────┐
-       │ Alertmanager│
-       │   Alerts    │
-       └─────────────┘
-
-⸻
-
-🧠 My Engineering Workflow
-
-       IDEA
-        │
-        ▼
+        IDEA
+         │
+         ▼
    ARCHITECTURE
-        │
-        ▼
-      BUILD
-        │
-        ▼
-   TEST & VALIDATE
-        │
-        ▼
+         │
+         ▼
+       BUILD
+         │
+         ▼
+        TEST
+         │
+         ▼
    CONTAINERIZE
-        │
-        ▼
+         │
+         ▼
       DEPLOY
-        │
-        ▼
+         │
+         ▼
      OBSERVE
-        │
-        ▼
+         │
+         ▼
       SECURE
-        │
-        ▼
-      SCALE
-        │
-        └──────────────► ITERATE
+         │
+         ▼
+       SCALE
+         │
+         ▼
+      ITERATE
+
+Build it. Deploy it. Observe it. Secure it. Scale it.
 
 ⸻
 
-🎯 Current Focus
+🎯 Currently Exploring
 
-I’m currently exploring deeper into:
-
-☸️  Kubernetes & Cloud-Native Architecture
-📊  Site Reliability Engineering
-🌐  Distributed Systems
-🤖  AI / ML Engineering
-🛡️  Cybersecurity & Threat Detection
-📈  Observability & Production Monitoring
-🔄  MLOps & CI/CD
-🏗️  System Design
+☸ Kubernetes & Cloud-Native Architecture
+⚙ Distributed Systems
+📊 Site Reliability Engineering
+🤖 AI / ML Engineering
+🔄 MLOps & CI/CD
+📈 Observability & Production Monitoring
+🛡 Cybersecurity & Threat Detection
+🏗 System Design & Scalable Architecture
 
 ⸻
 
 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vishva-ux&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishva-ux&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=vishva-ux&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishva-ux&layout=compact&hide_border=true" height="170"/>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=vishva-ux&theme=tokyonight&hide_border=true" />
-</p>
-
-⸻
-
-📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vishva-ux&theme=tokyo-night&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=vishva-ux&hide_border=true" />
 </p>
 
 ⸻
 
-🏆 GitHub Achievements
+🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=vishva-ux&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" />
+  <img src="https://raw.githubusercontent.com/vishva-ux/vishva-ux/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Graph" />
 </p>
 
 ⸻
@@ -374,10 +176,13 @@ I’m currently exploring deeper into:
 
 <p align="center">
 <a href="https://github.com/vishva-ux">
-<img src="https://img.shields.io/badge/GitHub-vishva--ux-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="mailto:vishvasaimon@gmail.com">
-<img src="https://img.shields.io/badge/Email-vishvasaimon%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="YOUR_LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 </p>
 
@@ -385,12 +190,9 @@ I’m currently exploring deeper into:
 
 <p align="center">
 
-⚡ Build systems. Solve problems. Keep learning.
+AI × Cloud × DevOps × SRE × Security
 
-AI • CLOUD • DEVOPS • SRE • SECURITY
+Engineering systems that don’t just work — they keep working.
 
-</p>
-<p align="center">
-  <sub>© 2026 Vishva Kanna</sub>
 </p>
 ```
